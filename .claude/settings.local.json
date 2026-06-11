@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \":*)",
+      "Bash(pip3 install:*)",
+      "Bash(npm install:*)",
+      "Read(//usr/local/bin/**)",
+      "Read(//Users/noorsadiya/.nvm/versions/**)",
+      "Bash(brew list:*)",
+      "Bash(/opt/homebrew/opt/node/bin/node --version)",
+      "Bash(/opt/homebrew/opt/node@20/bin/node --version)"
+    ]
+  }
+}
